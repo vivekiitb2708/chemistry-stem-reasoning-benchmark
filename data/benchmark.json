@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "chem-001",
+    "category": "thermodynamics",
+    "prompt": "An ideal gas contains 1.0 mol at 280 K in 10 L. Calculate pressure in kPa using R=8.314462618 kPa L mol^-1 K^-1.",
+    "expected": 232.80495330399998,
+    "unit": "kPa",
+    "solution": "P=nRT/V.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-002",
+    "category": "thermodynamics",
+    "prompt": "At 290 K, reaction enthalpy is -40 kJ/mol and entropy is -100 J/(mol K). Calculate Gibbs energy in kJ/mol.",
+    "expected": -11.0,
+    "unit": "kJ/mol",
+    "solution": "Delta G=Delta H-T Delta S; convert entropy to kJ/(mol K).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-003",
+    "category": "kinetics",
+    "prompt": "For irreversible first-order decay with k=0.020 s^-1 and initial concentration 0.50 mol/L, calculate concentration after 10 s in mol/L.",
+    "expected": 0.4093653765389909,
+    "unit": "mol/L",
+    "solution": "[A]=[A]0 exp(-kt).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-004",
+    "category": "kinetics",
+    "prompt": "A first-order reaction has k=0.010 s^-1. Calculate its half-life in seconds.",
+    "expected": 69.31471805599453,
+    "unit": "s",
+    "solution": "t_half=ln(2)/k.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-005",
+    "category": "equilibrium",
+    "prompt": "At 25 C, assume ideal complete dissociation of HCl at 0.001 mol/L and neglect water autoionization. Calculate pH.",
+    "expected": 3.0,
+    "unit": "pH",
+    "solution": "pH=-log10([H+]/1 mol/L).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-006",
+    "category": "equilibrium",
+    "prompt": "An ideal buffer has acid concentration 0.100 mol/L, conjugate base 0.080 mol/L and pKa=4.76. Calculate pH using Henderson-Hasselbalch.",
+    "expected": 4.6630899869919435,
+    "unit": "pH",
+    "solution": "pH=pKa+log10(base/acid).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-007",
+    "category": "spectroscopy",
+    "prompt": "Using Beer-Lambert law, molar absorptivity=1000 L/(mol cm), path=1.0 cm and concentration=0.0001 mol/L. Calculate dimensionless absorbance.",
+    "expected": 0.1,
+    "unit": "1",
+    "solution": "A=epsilon*l*c.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-008",
+    "category": "spectroscopy",
+    "prompt": "Calculate photon energy in eV for wavelength 400 nm using hc=1239.841984 eV nm.",
+    "expected": 3.0996049599999997,
+    "unit": "eV",
+    "solution": "E=hc/lambda.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-009",
+    "category": "electrochemistry",
+    "prompt": "At 298.15 K a two-electron cell has E0=1.1 V and dimensionless reaction quotient Q=0.10. Calculate cell voltage using R=8.314462618 J/(mol K), F=96485.33212 C/mol.",
+    "expected": 1.1295796748428608,
+    "unit": "V",
+    "solution": "E=E0-RT/(nF)*ln(Q).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-010",
+    "category": "electrochemistry",
+    "prompt": "Constant current 0.5 A flows for 60 s. Calculate moles of electrons transferred using F=96485.33212 C/mol.",
+    "expected": 0.0003109280896985319,
+    "unit": "mol",
+    "solution": "n=It/F.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-011",
+    "category": "stoichiometry",
+    "prompt": "Dissolve 2 g NaCl (molar mass 58.44 g/mol) to final volume 0.20 L. Calculate formal concentration in mol/L.",
+    "expected": 0.17111567419575632,
+    "unit": "mol/L",
+    "solution": "c=(mass/molar mass)/volume.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-012",
+    "category": "stoichiometry",
+    "prompt": "For 2 H2 + O2 -> 2 H2O, start with 2 mol H2 and 1.0 mol O2. Assuming complete reaction, calculate maximum mol H2O.",
+    "expected": 2,
+    "unit": "mol",
+    "solution": "Product moles=min(n(H2),2*n(O2)).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-013",
+    "category": "thermodynamics",
+    "prompt": "An ideal gas contains 1.25 mol at 290 K in 12 L. Calculate pressure in kPa using R=8.314462618 kPa L mol^-1 K^-1.",
+    "expected": 251.16605825208333,
+    "unit": "kPa",
+    "solution": "P=nRT/V.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-014",
+    "category": "thermodynamics",
+    "prompt": "At 300 K, reaction enthalpy is -37 kJ/mol and entropy is -95 J/(mol K). Calculate Gibbs energy in kJ/mol.",
+    "expected": -8.5,
+    "unit": "kJ/mol",
+    "solution": "Delta G=Delta H-T Delta S; convert entropy to kJ/(mol K).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-015",
+    "category": "kinetics",
+    "prompt": "For irreversible first-order decay with k=0.030 s^-1 and initial concentration 0.60 mol/L, calculate concentration after 12 s in mol/L.",
+    "expected": 0.4186057956426186,
+    "unit": "mol/L",
+    "solution": "[A]=[A]0 exp(-kt).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-016",
+    "category": "kinetics",
+    "prompt": "A first-order reaction has k=0.020 s^-1. Calculate its half-life in seconds.",
+    "expected": 34.657359027997266,
+    "unit": "s",
+    "solution": "t_half=ln(2)/k.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-017",
+    "category": "equilibrium",
+    "prompt": "At 25 C, assume ideal complete dissociation of HCl at 0.002 mol/L and neglect water autoionization. Calculate pH.",
+    "expected": 2.6989700043360187,
+    "unit": "pH",
+    "solution": "pH=-log10([H+]/1 mol/L).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-018",
+    "category": "equilibrium",
+    "prompt": "An ideal buffer has acid concentration 0.110 mol/L, conjugate base 0.100 mol/L and pKa=4.76. Calculate pH using Henderson-Hasselbalch.",
+    "expected": 4.718607314841774,
+    "unit": "pH",
+    "solution": "pH=pKa+log10(base/acid).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-019",
+    "category": "spectroscopy",
+    "prompt": "Using Beer-Lambert law, molar absorptivity=1100 L/(mol cm), path=1.1 cm and concentration=0.0002 mol/L. Calculate dimensionless absorbance.",
+    "expected": 0.24200000000000002,
+    "unit": "1",
+    "solution": "A=epsilon*l*c.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-020",
+    "category": "spectroscopy",
+    "prompt": "Calculate photon energy in eV for wavelength 420 nm using hc=1239.841984 eV nm.",
+    "expected": 2.9520047238095235,
+    "unit": "eV",
+    "solution": "E=hc/lambda.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-021",
+    "category": "electrochemistry",
+    "prompt": "At 298.15 K a two-electron cell has E0=1.1 V and dimensionless reaction quotient Q=0.20. Calculate cell voltage using R=8.314462618 J/(mol K), F=96485.33212 C/mol.",
+    "expected": 1.1206753054531724,
+    "unit": "V",
+    "solution": "E=E0-RT/(nF)*ln(Q).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-022",
+    "category": "electrochemistry",
+    "prompt": "Constant current 0.7 A flows for 90 s. Calculate moles of electrons transferred using F=96485.33212 C/mol.",
+    "expected": 0.0006529489883669168,
+    "unit": "mol",
+    "solution": "n=It/F.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-023",
+    "category": "stoichiometry",
+    "prompt": "Dissolve 3 g NaCl (molar mass 58.44 g/mol) to final volume 0.25 L. Calculate formal concentration in mol/L.",
+    "expected": 0.20533880903490762,
+    "unit": "mol/L",
+    "solution": "c=(mass/molar mass)/volume.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-024",
+    "category": "stoichiometry",
+    "prompt": "For 2 H2 + O2 -> 2 H2O, start with 3 mol H2 and 1.2 mol O2. Assuming complete reaction, calculate maximum mol H2O.",
+    "expected": 2.4,
+    "unit": "mol",
+    "solution": "Product moles=min(n(H2),2*n(O2)).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-025",
+    "category": "thermodynamics",
+    "prompt": "An ideal gas contains 1.5 mol at 300 K in 14 L. Calculate pressure in kPa using R=8.314462618 kPa L mol^-1 K^-1.",
+    "expected": 267.25058415,
+    "unit": "kPa",
+    "solution": "P=nRT/V.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-026",
+    "category": "thermodynamics",
+    "prompt": "At 310 K, reaction enthalpy is -34 kJ/mol and entropy is -90 J/(mol K). Calculate Gibbs energy in kJ/mol.",
+    "expected": -6.100000000000001,
+    "unit": "kJ/mol",
+    "solution": "Delta G=Delta H-T Delta S; convert entropy to kJ/(mol K).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-027",
+    "category": "kinetics",
+    "prompt": "For irreversible first-order decay with k=0.040 s^-1 and initial concentration 0.70 mol/L, calculate concentration after 14 s in mol/L.",
+    "expected": 0.3998463446941704,
+    "unit": "mol/L",
+    "solution": "[A]=[A]0 exp(-kt).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-028",
+    "category": "kinetics",
+    "prompt": "A first-order reaction has k=0.030 s^-1. Calculate its half-life in seconds.",
+    "expected": 23.104906018664845,
+    "unit": "s",
+    "solution": "t_half=ln(2)/k.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-029",
+    "category": "equilibrium",
+    "prompt": "At 25 C, assume ideal complete dissociation of HCl at 0.003 mol/L and neglect water autoionization. Calculate pH.",
+    "expected": 2.5228787452803374,
+    "unit": "pH",
+    "solution": "pH=-log10([H+]/1 mol/L).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-030",
+    "category": "equilibrium",
+    "prompt": "An ideal buffer has acid concentration 0.120 mol/L, conjugate base 0.120 mol/L and pKa=4.76. Calculate pH using Henderson-Hasselbalch.",
+    "expected": 4.76,
+    "unit": "pH",
+    "solution": "pH=pKa+log10(base/acid).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-031",
+    "category": "spectroscopy",
+    "prompt": "Using Beer-Lambert law, molar absorptivity=1200 L/(mol cm), path=1.2 cm and concentration=0.0003 mol/L. Calculate dimensionless absorbance.",
+    "expected": 0.43200000000000005,
+    "unit": "1",
+    "solution": "A=epsilon*l*c.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-032",
+    "category": "spectroscopy",
+    "prompt": "Calculate photon energy in eV for wavelength 440 nm using hc=1239.841984 eV nm.",
+    "expected": 2.817822690909091,
+    "unit": "eV",
+    "solution": "E=hc/lambda.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-033",
+    "category": "electrochemistry",
+    "prompt": "At 298.15 K a two-electron cell has E0=1.1 V and dimensionless reaction quotient Q=0.30. Calculate cell voltage using R=8.314462618 J/(mol K), F=96485.33212 C/mol.",
+    "expected": 1.1154665832676356,
+    "unit": "V",
+    "solution": "E=E0-RT/(nF)*ln(Q).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-034",
+    "category": "electrochemistry",
+    "prompt": "Constant current 0.9 A flows for 120 s. Calculate moles of electrons transferred using F=96485.33212 C/mol.",
+    "expected": 0.0011193411229147147,
+    "unit": "mol",
+    "solution": "n=It/F.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-035",
+    "category": "stoichiometry",
+    "prompt": "Dissolve 4 g NaCl (molar mass 58.44 g/mol) to final volume 0.30 L. Calculate formal concentration in mol/L.",
+    "expected": 0.2281542322610084,
+    "unit": "mol/L",
+    "solution": "c=(mass/molar mass)/volume.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-036",
+    "category": "stoichiometry",
+    "prompt": "For 2 H2 + O2 -> 2 H2O, start with 4 mol H2 and 1.4 mol O2. Assuming complete reaction, calculate maximum mol H2O.",
+    "expected": 2.8,
+    "unit": "mol",
+    "solution": "Product moles=min(n(H2),2*n(O2)).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-037",
+    "category": "thermodynamics",
+    "prompt": "An ideal gas contains 1.75 mol at 310 K in 16 L. Calculate pressure in kPa using R=8.314462618 kPa L mol^-1 K^-1.",
+    "expected": 281.9122481415625,
+    "unit": "kPa",
+    "solution": "P=nRT/V.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-038",
+    "category": "thermodynamics",
+    "prompt": "At 320 K, reaction enthalpy is -31 kJ/mol and entropy is -85 J/(mol K). Calculate Gibbs energy in kJ/mol.",
+    "expected": -3.8000000000000007,
+    "unit": "kJ/mol",
+    "solution": "Delta G=Delta H-T Delta S; convert entropy to kJ/(mol K).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-039",
+    "category": "kinetics",
+    "prompt": "For irreversible first-order decay with k=0.050 s^-1 and initial concentration 0.80 mol/L, calculate concentration after 16 s in mol/L.",
+    "expected": 0.35946317129377725,
+    "unit": "mol/L",
+    "solution": "[A]=[A]0 exp(-kt).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-040",
+    "category": "kinetics",
+    "prompt": "A first-order reaction has k=0.040 s^-1. Calculate its half-life in seconds.",
+    "expected": 17.328679513998633,
+    "unit": "s",
+    "solution": "t_half=ln(2)/k.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-041",
+    "category": "equilibrium",
+    "prompt": "At 25 C, assume ideal complete dissociation of HCl at 0.004 mol/L and neglect water autoionization. Calculate pH.",
+    "expected": 2.3979400086720375,
+    "unit": "pH",
+    "solution": "pH=-log10([H+]/1 mol/L).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-042",
+    "category": "equilibrium",
+    "prompt": "An ideal buffer has acid concentration 0.130 mol/L, conjugate base 0.140 mol/L and pKa=4.76. Calculate pH using Henderson-Hasselbalch.",
+    "expected": 4.792184683371401,
+    "unit": "pH",
+    "solution": "pH=pKa+log10(base/acid).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-043",
+    "category": "spectroscopy",
+    "prompt": "Using Beer-Lambert law, molar absorptivity=1300 L/(mol cm), path=1.3 cm and concentration=0.0004 mol/L. Calculate dimensionless absorbance.",
+    "expected": 0.676,
+    "unit": "1",
+    "solution": "A=epsilon*l*c.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-044",
+    "category": "spectroscopy",
+    "prompt": "Calculate photon energy in eV for wavelength 460 nm using hc=1239.841984 eV nm.",
+    "expected": 2.695308660869565,
+    "unit": "eV",
+    "solution": "E=hc/lambda.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-045",
+    "category": "electrochemistry",
+    "prompt": "At 298.15 K a two-electron cell has E0=1.1 V and dimensionless reaction quotient Q=0.40. Calculate cell voltage using R=8.314462618 J/(mol K), F=96485.33212 C/mol.",
+    "expected": 1.1117709360634842,
+    "unit": "V",
+    "solution": "E=E0-RT/(nF)*ln(Q).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-046",
+    "category": "electrochemistry",
+    "prompt": "Constant current 1.1 A flows for 150 s. Calculate moles of electrons transferred using F=96485.33212 C/mol.",
+    "expected": 0.0017101044933419253,
+    "unit": "mol",
+    "solution": "n=It/F.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-047",
+    "category": "stoichiometry",
+    "prompt": "Dissolve 5 g NaCl (molar mass 58.44 g/mol) to final volume 0.35 L. Calculate formal concentration in mol/L.",
+    "expected": 0.24445096313679476,
+    "unit": "mol/L",
+    "solution": "c=(mass/molar mass)/volume.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-048",
+    "category": "stoichiometry",
+    "prompt": "For 2 H2 + O2 -> 2 H2O, start with 5 mol H2 and 1.6 mol O2. Assuming complete reaction, calculate maximum mol H2O.",
+    "expected": 3.2,
+    "unit": "mol",
+    "solution": "Product moles=min(n(H2),2*n(O2)).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-049",
+    "category": "thermodynamics",
+    "prompt": "An ideal gas contains 2.0 mol at 320 K in 18 L. Calculate pressure in kPa using R=8.314462618 kPa L mol^-1 K^-1.",
+    "expected": 295.6253375288889,
+    "unit": "kPa",
+    "solution": "P=nRT/V.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-050",
+    "category": "thermodynamics",
+    "prompt": "At 330 K, reaction enthalpy is -28 kJ/mol and entropy is -80 J/(mol K). Calculate Gibbs energy in kJ/mol.",
+    "expected": -1.6000000000000014,
+    "unit": "kJ/mol",
+    "solution": "Delta G=Delta H-T Delta S; convert entropy to kJ/(mol K).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-051",
+    "category": "kinetics",
+    "prompt": "For irreversible first-order decay with k=0.060 s^-1 and initial concentration 0.90 mol/L, calculate concentration after 18 s in mol/L.",
+    "expected": 0.3056359730804452,
+    "unit": "mol/L",
+    "solution": "[A]=[A]0 exp(-kt).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-052",
+    "category": "kinetics",
+    "prompt": "A first-order reaction has k=0.050 s^-1. Calculate its half-life in seconds.",
+    "expected": 13.862943611198904,
+    "unit": "s",
+    "solution": "t_half=ln(2)/k.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-053",
+    "category": "equilibrium",
+    "prompt": "At 25 C, assume ideal complete dissociation of HCl at 0.005 mol/L and neglect water autoionization. Calculate pH.",
+    "expected": 2.3010299956639813,
+    "unit": "pH",
+    "solution": "pH=-log10([H+]/1 mol/L).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-054",
+    "category": "equilibrium",
+    "prompt": "An ideal buffer has acid concentration 0.140 mol/L, conjugate base 0.160 mol/L and pKa=4.76. Calculate pH using Henderson-Hasselbalch.",
+    "expected": 4.817991946977687,
+    "unit": "pH",
+    "solution": "pH=pKa+log10(base/acid).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-055",
+    "category": "spectroscopy",
+    "prompt": "Using Beer-Lambert law, molar absorptivity=1400 L/(mol cm), path=1.4 cm and concentration=0.0005 mol/L. Calculate dimensionless absorbance.",
+    "expected": 0.9799999999999999,
+    "unit": "1",
+    "solution": "A=epsilon*l*c.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-056",
+    "category": "spectroscopy",
+    "prompt": "Calculate photon energy in eV for wavelength 480 nm using hc=1239.841984 eV nm.",
+    "expected": 2.583004133333333,
+    "unit": "eV",
+    "solution": "E=hc/lambda.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-057",
+    "category": "electrochemistry",
+    "prompt": "At 298.15 K a two-electron cell has E0=1.1 V and dimensionless reaction quotient Q=0.50. Calculate cell voltage using R=8.314462618 J/(mol K), F=96485.33212 C/mol.",
+    "expected": 1.1089043693896885,
+    "unit": "V",
+    "solution": "E=E0-RT/(nF)*ln(Q).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-058",
+    "category": "electrochemistry",
+    "prompt": "Constant current 1.3 A flows for 180 s. Calculate moles of electrons transferred using F=96485.33212 C/mol.",
+    "expected": 0.0024252390996485486,
+    "unit": "mol",
+    "solution": "n=It/F.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-059",
+    "category": "stoichiometry",
+    "prompt": "Dissolve 6 g NaCl (molar mass 58.44 g/mol) to final volume 0.40 L. Calculate formal concentration in mol/L.",
+    "expected": 0.2566735112936345,
+    "unit": "mol/L",
+    "solution": "c=(mass/molar mass)/volume.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-060",
+    "category": "stoichiometry",
+    "prompt": "For 2 H2 + O2 -> 2 H2O, start with 6 mol H2 and 1.8 mol O2. Assuming complete reaction, calculate maximum mol H2O.",
+    "expected": 3.6,
+    "unit": "mol",
+    "solution": "Product moles=min(n(H2),2*n(O2)).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-061",
+    "category": "thermodynamics",
+    "prompt": "An ideal gas contains 2.25 mol at 330 K in 20 L. Calculate pressure in kPa using R=8.314462618 kPa L mol^-1 K^-1.",
+    "expected": 308.67442469325,
+    "unit": "kPa",
+    "solution": "P=nRT/V.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-062",
+    "category": "thermodynamics",
+    "prompt": "At 340 K, reaction enthalpy is -25 kJ/mol and entropy is -75 J/(mol K). Calculate Gibbs energy in kJ/mol.",
+    "expected": 0.5,
+    "unit": "kJ/mol",
+    "solution": "Delta G=Delta H-T Delta S; convert entropy to kJ/(mol K).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-063",
+    "category": "kinetics",
+    "prompt": "For irreversible first-order decay with k=0.070 s^-1 and initial concentration 1.00 mol/L, calculate concentration after 20 s in mol/L.",
+    "expected": 0.24659696394160643,
+    "unit": "mol/L",
+    "solution": "[A]=[A]0 exp(-kt).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-064",
+    "category": "kinetics",
+    "prompt": "A first-order reaction has k=0.060 s^-1. Calculate its half-life in seconds.",
+    "expected": 11.552453009332423,
+    "unit": "s",
+    "solution": "t_half=ln(2)/k.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-065",
+    "category": "equilibrium",
+    "prompt": "At 25 C, assume ideal complete dissociation of HCl at 0.006 mol/L and neglect water autoionization. Calculate pH.",
+    "expected": 2.221848749616356,
+    "unit": "pH",
+    "solution": "pH=-log10([H+]/1 mol/L).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-066",
+    "category": "equilibrium",
+    "prompt": "An ideal buffer has acid concentration 0.150 mol/L, conjugate base 0.180 mol/L and pKa=4.76. Calculate pH using Henderson-Hasselbalch.",
+    "expected": 4.839181246047625,
+    "unit": "pH",
+    "solution": "pH=pKa+log10(base/acid).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-067",
+    "category": "spectroscopy",
+    "prompt": "Using Beer-Lambert law, molar absorptivity=1500 L/(mol cm), path=1.5 cm and concentration=0.0006 mol/L. Calculate dimensionless absorbance.",
+    "expected": 1.35,
+    "unit": "1",
+    "solution": "A=epsilon*l*c.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-068",
+    "category": "spectroscopy",
+    "prompt": "Calculate photon energy in eV for wavelength 500 nm using hc=1239.841984 eV nm.",
+    "expected": 2.479683968,
+    "unit": "eV",
+    "solution": "E=hc/lambda.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-069",
+    "category": "electrochemistry",
+    "prompt": "At 298.15 K a two-electron cell has E0=1.1 V and dimensionless reaction quotient Q=0.60. Calculate cell voltage using R=8.314462618 J/(mol K), F=96485.33212 C/mol.",
+    "expected": 1.1065622138779472,
+    "unit": "V",
+    "solution": "E=E0-RT/(nF)*ln(Q).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-070",
+    "category": "electrochemistry",
+    "prompt": "Constant current 1.5 A flows for 210 s. Calculate moles of electrons transferred using F=96485.33212 C/mol.",
+    "expected": 0.0032647449418345847,
+    "unit": "mol",
+    "solution": "n=It/F.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-071",
+    "category": "stoichiometry",
+    "prompt": "Dissolve 7 g NaCl (molar mass 58.44 g/mol) to final volume 0.45 L. Calculate formal concentration in mol/L.",
+    "expected": 0.2661799376378432,
+    "unit": "mol/L",
+    "solution": "c=(mass/molar mass)/volume.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-072",
+    "category": "stoichiometry",
+    "prompt": "For 2 H2 + O2 -> 2 H2O, start with 7 mol H2 and 2.0 mol O2. Assuming complete reaction, calculate maximum mol H2O.",
+    "expected": 4.0,
+    "unit": "mol",
+    "solution": "Product moles=min(n(H2),2*n(O2)).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-073",
+    "category": "thermodynamics",
+    "prompt": "An ideal gas contains 2.5 mol at 340 K in 22 L. Calculate pressure in kPa using R=8.314462618 kPa L mol^-1 K^-1.",
+    "expected": 321.24060115,
+    "unit": "kPa",
+    "solution": "P=nRT/V.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-074",
+    "category": "thermodynamics",
+    "prompt": "At 350 K, reaction enthalpy is -22 kJ/mol and entropy is -70 J/(mol K). Calculate Gibbs energy in kJ/mol.",
+    "expected": 2.5,
+    "unit": "kJ/mol",
+    "solution": "Delta G=Delta H-T Delta S; convert entropy to kJ/(mol K).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-075",
+    "category": "kinetics",
+    "prompt": "For irreversible first-order decay with k=0.080 s^-1 and initial concentration 1.10 mol/L, calculate concentration after 22 s in mol/L.",
+    "expected": 0.1892493502053556,
+    "unit": "mol/L",
+    "solution": "[A]=[A]0 exp(-kt).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-076",
+    "category": "kinetics",
+    "prompt": "A first-order reaction has k=0.070 s^-1. Calculate its half-life in seconds.",
+    "expected": 9.902102579427789,
+    "unit": "s",
+    "solution": "t_half=ln(2)/k.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-077",
+    "category": "equilibrium",
+    "prompt": "At 25 C, assume ideal complete dissociation of HCl at 0.007 mol/L and neglect water autoionization. Calculate pH.",
+    "expected": 2.154901959985743,
+    "unit": "pH",
+    "solution": "pH=-log10([H+]/1 mol/L).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-078",
+    "category": "equilibrium",
+    "prompt": "An ideal buffer has acid concentration 0.160 mol/L, conjugate base 0.200 mol/L and pKa=4.76. Calculate pH using Henderson-Hasselbalch.",
+    "expected": 4.856910013008056,
+    "unit": "pH",
+    "solution": "pH=pKa+log10(base/acid).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-079",
+    "category": "spectroscopy",
+    "prompt": "Using Beer-Lambert law, molar absorptivity=1600 L/(mol cm), path=1.6 cm and concentration=0.0007 mol/L. Calculate dimensionless absorbance.",
+    "expected": 1.792,
+    "unit": "1",
+    "solution": "A=epsilon*l*c.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-080",
+    "category": "spectroscopy",
+    "prompt": "Calculate photon energy in eV for wavelength 520 nm using hc=1239.841984 eV nm.",
+    "expected": 2.3843115076923076,
+    "unit": "eV",
+    "solution": "E=hc/lambda.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-081",
+    "category": "electrochemistry",
+    "prompt": "At 298.15 K a two-electron cell has E0=1.1 V and dimensionless reaction quotient Q=0.70. Calculate cell voltage using R=8.314462618 J/(mol K), F=96485.33212 C/mol.",
+    "expected": 1.1045819496089002,
+    "unit": "V",
+    "solution": "E=E0-RT/(nF)*ln(Q).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-082",
+    "category": "electrochemistry",
+    "prompt": "Constant current 1.7 A flows for 240 s. Calculate moles of electrons transferred using F=96485.33212 C/mol.",
+    "expected": 0.004228622019900034,
+    "unit": "mol",
+    "solution": "n=It/F.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-083",
+    "category": "stoichiometry",
+    "prompt": "Dissolve 8 g NaCl (molar mass 58.44 g/mol) to final volume 0.50 L. Calculate formal concentration in mol/L.",
+    "expected": 0.2737850787132101,
+    "unit": "mol/L",
+    "solution": "c=(mass/molar mass)/volume.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-084",
+    "category": "stoichiometry",
+    "prompt": "For 2 H2 + O2 -> 2 H2O, start with 8 mol H2 and 2.2 mol O2. Assuming complete reaction, calculate maximum mol H2O.",
+    "expected": 4.4,
+    "unit": "mol",
+    "solution": "Product moles=min(n(H2),2*n(O2)).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-085",
+    "category": "thermodynamics",
+    "prompt": "An ideal gas contains 2.75 mol at 350 K in 24 L. Calculate pressure in kPa using R=8.314462618 kPa L mol^-1 K^-1.",
+    "expected": 333.4445945760417,
+    "unit": "kPa",
+    "solution": "P=nRT/V.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-086",
+    "category": "thermodynamics",
+    "prompt": "At 360 K, reaction enthalpy is -19 kJ/mol and entropy is -65 J/(mol K). Calculate Gibbs energy in kJ/mol.",
+    "expected": 4.399999999999999,
+    "unit": "kJ/mol",
+    "solution": "Delta G=Delta H-T Delta S; convert entropy to kJ/(mol K).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-087",
+    "category": "kinetics",
+    "prompt": "For irreversible first-order decay with k=0.090 s^-1 and initial concentration 1.20 mol/L, calculate concentration after 24 s in mol/L.",
+    "expected": 0.13839014524567503,
+    "unit": "mol/L",
+    "solution": "[A]=[A]0 exp(-kt).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-088",
+    "category": "kinetics",
+    "prompt": "A first-order reaction has k=0.080 s^-1. Calculate its half-life in seconds.",
+    "expected": 8.664339756999317,
+    "unit": "s",
+    "solution": "t_half=ln(2)/k.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-089",
+    "category": "equilibrium",
+    "prompt": "At 25 C, assume ideal complete dissociation of HCl at 0.008 mol/L and neglect water autoionization. Calculate pH.",
+    "expected": 2.0969100130080562,
+    "unit": "pH",
+    "solution": "pH=-log10([H+]/1 mol/L).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-090",
+    "category": "equilibrium",
+    "prompt": "An ideal buffer has acid concentration 0.170 mol/L, conjugate base 0.220 mol/L and pKa=4.76. Calculate pH using Henderson-Hasselbalch.",
+    "expected": 4.871973759443932,
+    "unit": "pH",
+    "solution": "pH=pKa+log10(base/acid).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-091",
+    "category": "spectroscopy",
+    "prompt": "Using Beer-Lambert law, molar absorptivity=1700 L/(mol cm), path=1.7 cm and concentration=0.0008 mol/L. Calculate dimensionless absorbance.",
+    "expected": 2.3120000000000003,
+    "unit": "1",
+    "solution": "A=epsilon*l*c.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-092",
+    "category": "spectroscopy",
+    "prompt": "Calculate photon energy in eV for wavelength 540 nm using hc=1239.841984 eV nm.",
+    "expected": 2.296003674074074,
+    "unit": "eV",
+    "solution": "E=hc/lambda.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-093",
+    "category": "electrochemistry",
+    "prompt": "At 298.15 K a two-electron cell has E0=1.1 V and dimensionless reaction quotient Q=0.80. Calculate cell voltage using R=8.314462618 J/(mol K), F=96485.33212 C/mol.",
+    "expected": 1.1028665666737958,
+    "unit": "V",
+    "solution": "E=E0-RT/(nF)*ln(Q).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-094",
+    "category": "electrochemistry",
+    "prompt": "Constant current 1.9 A flows for 270 s. Calculate moles of electrons transferred using F=96485.33212 C/mol.",
+    "expected": 0.005316870333844895,
+    "unit": "mol",
+    "solution": "n=It/F.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-095",
+    "category": "stoichiometry",
+    "prompt": "Dissolve 9 g NaCl (molar mass 58.44 g/mol) to final volume 0.55 L. Calculate formal concentration in mol/L.",
+    "expected": 0.2800074668657831,
+    "unit": "mol/L",
+    "solution": "c=(mass/molar mass)/volume.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-096",
+    "category": "stoichiometry",
+    "prompt": "For 2 H2 + O2 -> 2 H2O, start with 9 mol H2 and 2.4 mol O2. Assuming complete reaction, calculate maximum mol H2O.",
+    "expected": 4.800000000000001,
+    "unit": "mol",
+    "solution": "Product moles=min(n(H2),2*n(O2)).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-097",
+    "category": "thermodynamics",
+    "prompt": "An ideal gas contains 3.0 mol at 360 K in 26 L. Calculate pressure in kPa using R=8.314462618 kPa L mol^-1 K^-1.",
+    "expected": 345.36998567076927,
+    "unit": "kPa",
+    "solution": "P=nRT/V.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-098",
+    "category": "thermodynamics",
+    "prompt": "At 370 K, reaction enthalpy is -16 kJ/mol and entropy is -60 J/(mol K). Calculate Gibbs energy in kJ/mol.",
+    "expected": 6.199999999999999,
+    "unit": "kJ/mol",
+    "solution": "Delta G=Delta H-T Delta S; convert entropy to kJ/(mol K).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-099",
+    "category": "kinetics",
+    "prompt": "For irreversible first-order decay with k=0.100 s^-1 and initial concentration 1.30 mol/L, calculate concentration after 26 s in mol/L.",
+    "expected": 0.09655565167863404,
+    "unit": "mol/L",
+    "solution": "[A]=[A]0 exp(-kt).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-100",
+    "category": "kinetics",
+    "prompt": "A first-order reaction has k=0.090 s^-1. Calculate its half-life in seconds.",
+    "expected": 7.701635339554948,
+    "unit": "s",
+    "solution": "t_half=ln(2)/k.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-101",
+    "category": "equilibrium",
+    "prompt": "At 25 C, assume ideal complete dissociation of HCl at 0.009 mol/L and neglect water autoionization. Calculate pH.",
+    "expected": 2.0457574905606752,
+    "unit": "pH",
+    "solution": "pH=-log10([H+]/1 mol/L).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-102",
+    "category": "equilibrium",
+    "prompt": "An ideal buffer has acid concentration 0.180 mol/L, conjugate base 0.240 mol/L and pKa=4.76. Calculate pH using Henderson-Hasselbalch.",
+    "expected": 4.8849387366083,
+    "unit": "pH",
+    "solution": "pH=pKa+log10(base/acid).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-103",
+    "category": "spectroscopy",
+    "prompt": "Using Beer-Lambert law, molar absorptivity=1800 L/(mol cm), path=1.8 cm and concentration=0.0009 mol/L. Calculate dimensionless absorbance.",
+    "expected": 2.9160000000000004,
+    "unit": "1",
+    "solution": "A=epsilon*l*c.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-104",
+    "category": "spectroscopy",
+    "prompt": "Calculate photon energy in eV for wavelength 560 nm using hc=1239.841984 eV nm.",
+    "expected": 2.2140035428571427,
+    "unit": "eV",
+    "solution": "E=hc/lambda.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-105",
+    "category": "electrochemistry",
+    "prompt": "At 298.15 K a two-electron cell has E0=1.1 V and dimensionless reaction quotient Q=0.90. Calculate cell voltage using R=8.314462618 J/(mol K), F=96485.33212 C/mol.",
+    "expected": 1.1013534916924101,
+    "unit": "V",
+    "solution": "E=E0-RT/(nF)*ln(Q).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-106",
+    "category": "electrochemistry",
+    "prompt": "Constant current 2.1 A flows for 300 s. Calculate moles of electrons transferred using F=96485.33212 C/mol.",
+    "expected": 0.006529489883669169,
+    "unit": "mol",
+    "solution": "n=It/F.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-107",
+    "category": "stoichiometry",
+    "prompt": "Dissolve 10 g NaCl (molar mass 58.44 g/mol) to final volume 0.60 L. Calculate formal concentration in mol/L.",
+    "expected": 0.28519279032626055,
+    "unit": "mol/L",
+    "solution": "c=(mass/molar mass)/volume.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-108",
+    "category": "stoichiometry",
+    "prompt": "For 2 H2 + O2 -> 2 H2O, start with 10 mol H2 and 2.6 mol O2. Assuming complete reaction, calculate maximum mol H2O.",
+    "expected": 5.2,
+    "unit": "mol",
+    "solution": "Product moles=min(n(H2),2*n(O2)).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-109",
+    "category": "thermodynamics",
+    "prompt": "An ideal gas contains 3.25 mol at 370 K in 28 L. Calculate pressure in kPa using R=8.314462618 kPa L mol^-1 K^-1.",
+    "expected": 357.07647493375,
+    "unit": "kPa",
+    "solution": "P=nRT/V.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-110",
+    "category": "thermodynamics",
+    "prompt": "At 380 K, reaction enthalpy is -13 kJ/mol and entropy is -55 J/(mol K). Calculate Gibbs energy in kJ/mol.",
+    "expected": 7.899999999999999,
+    "unit": "kJ/mol",
+    "solution": "Delta G=Delta H-T Delta S; convert entropy to kJ/(mol K).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-111",
+    "category": "kinetics",
+    "prompt": "For irreversible first-order decay with k=0.110 s^-1 and initial concentration 1.40 mol/L, calculate concentration after 28 s in mol/L.",
+    "expected": 0.06434295930866188,
+    "unit": "mol/L",
+    "solution": "[A]=[A]0 exp(-kt).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-112",
+    "category": "kinetics",
+    "prompt": "A first-order reaction has k=0.100 s^-1. Calculate its half-life in seconds.",
+    "expected": 6.931471805599452,
+    "unit": "s",
+    "solution": "t_half=ln(2)/k.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-113",
+    "category": "equilibrium",
+    "prompt": "At 25 C, assume ideal complete dissociation of HCl at 0.010 mol/L and neglect water autoionization. Calculate pH.",
+    "expected": 2.0,
+    "unit": "pH",
+    "solution": "pH=-log10([H+]/1 mol/L).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-114",
+    "category": "equilibrium",
+    "prompt": "An ideal buffer has acid concentration 0.190 mol/L, conjugate base 0.260 mol/L and pKa=4.76. Calculate pH using Henderson-Hasselbalch.",
+    "expected": 4.896219747017989,
+    "unit": "pH",
+    "solution": "pH=pKa+log10(base/acid).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-115",
+    "category": "spectroscopy",
+    "prompt": "Using Beer-Lambert law, molar absorptivity=1900 L/(mol cm), path=1.9 cm and concentration=0.0010 mol/L. Calculate dimensionless absorbance.",
+    "expected": 3.61,
+    "unit": "1",
+    "solution": "A=epsilon*l*c.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-116",
+    "category": "spectroscopy",
+    "prompt": "Calculate photon energy in eV for wavelength 580 nm using hc=1239.841984 eV nm.",
+    "expected": 2.137658593103448,
+    "unit": "eV",
+    "solution": "E=hc/lambda.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-117",
+    "category": "electrochemistry",
+    "prompt": "At 298.15 K a two-electron cell has E0=1.1 V and dimensionless reaction quotient Q=1.00. Calculate cell voltage using R=8.314462618 J/(mol K), F=96485.33212 C/mol.",
+    "expected": 1.1,
+    "unit": "V",
+    "solution": "E=E0-RT/(nF)*ln(Q).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-118",
+    "category": "electrochemistry",
+    "prompt": "Constant current 2.3 A flows for 330 s. Calculate moles of electrons transferred using F=96485.33212 C/mol.",
+    "expected": 0.007866480669372854,
+    "unit": "mol",
+    "solution": "n=It/F.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-119",
+    "category": "stoichiometry",
+    "prompt": "Dissolve 11 g NaCl (molar mass 58.44 g/mol) to final volume 0.65 L. Calculate formal concentration in mol/L.",
+    "expected": 0.28958037171589535,
+    "unit": "mol/L",
+    "solution": "c=(mass/molar mass)/volume.",
+    "rtol": 0.005,
+    "atol": 1e-08
+  },
+  {
+    "id": "chem-120",
+    "category": "stoichiometry",
+    "prompt": "For 2 H2 + O2 -> 2 H2O, start with 11 mol H2 and 2.8 mol O2. Assuming complete reaction, calculate maximum mol H2O.",
+    "expected": 5.6,
+    "unit": "mol",
+    "solution": "Product moles=min(n(H2),2*n(O2)).",
+    "rtol": 0.005,
+    "atol": 1e-08
+  }
+]

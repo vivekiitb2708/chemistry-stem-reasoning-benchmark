@@ -1,0 +1,671 @@
+{
+  "overall": {
+    "total": 120,
+    "passed": 116,
+    "accuracy": 0.9666666666666667,
+    "outcomes": {
+      "invalid_number": 1,
+      "missing_response": 1,
+      "pass": 116,
+      "wrong_unit": 1,
+      "wrong_value": 1
+    }
+  },
+  "by_category": {
+    "electrochemistry": {
+      "total": 20,
+      "passed": 20,
+      "accuracy": 1.0,
+      "outcomes": {
+        "pass": 20
+      }
+    },
+    "equilibrium": {
+      "total": 20,
+      "passed": 20,
+      "accuracy": 1.0,
+      "outcomes": {
+        "pass": 20
+      }
+    },
+    "kinetics": {
+      "total": 20,
+      "passed": 18,
+      "accuracy": 0.9,
+      "outcomes": {
+        "invalid_number": 1,
+        "missing_response": 1,
+        "pass": 18
+      }
+    },
+    "spectroscopy": {
+      "total": 20,
+      "passed": 20,
+      "accuracy": 1.0,
+      "outcomes": {
+        "pass": 20
+      }
+    },
+    "stoichiometry": {
+      "total": 20,
+      "passed": 20,
+      "accuracy": 1.0,
+      "outcomes": {
+        "pass": 20
+      }
+    },
+    "thermodynamics": {
+      "total": 20,
+      "passed": 18,
+      "accuracy": 0.9,
+      "outcomes": {
+        "pass": 18,
+        "wrong_unit": 1,
+        "wrong_value": 1
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "chem-001",
+      "category": "thermodynamics",
+      "result": "wrong_value"
+    },
+    {
+      "id": "chem-002",
+      "category": "thermodynamics",
+      "result": "wrong_unit"
+    },
+    {
+      "id": "chem-003",
+      "category": "kinetics",
+      "result": "invalid_number"
+    },
+    {
+      "id": "chem-004",
+      "category": "kinetics",
+      "result": "missing_response"
+    },
+    {
+      "id": "chem-005",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-006",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-007",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-008",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-009",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-010",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-011",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-012",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-013",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-014",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-015",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-016",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-017",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-018",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-019",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-020",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-021",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-022",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-023",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-024",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-025",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-026",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-027",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-028",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-029",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-030",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-031",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-032",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-033",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-034",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-035",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-036",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-037",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-038",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-039",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-040",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-041",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-042",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-043",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-044",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-045",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-046",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-047",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-048",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-049",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-050",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-051",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-052",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-053",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-054",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-055",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-056",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-057",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-058",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-059",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-060",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-061",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-062",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-063",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-064",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-065",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-066",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-067",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-068",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-069",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-070",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-071",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-072",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-073",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-074",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-075",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-076",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-077",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-078",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-079",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-080",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-081",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-082",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-083",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-084",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-085",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-086",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-087",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-088",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-089",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-090",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-091",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-092",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-093",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-094",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-095",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-096",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-097",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-098",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-099",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-100",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-101",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-102",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-103",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-104",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-105",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-106",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-107",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-108",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-109",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-110",
+      "category": "thermodynamics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-111",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-112",
+      "category": "kinetics",
+      "result": "pass"
+    },
+    {
+      "id": "chem-113",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-114",
+      "category": "equilibrium",
+      "result": "pass"
+    },
+    {
+      "id": "chem-115",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-116",
+      "category": "spectroscopy",
+      "result": "pass"
+    },
+    {
+      "id": "chem-117",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-118",
+      "category": "electrochemistry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-119",
+      "category": "stoichiometry",
+      "result": "pass"
+    },
+    {
+      "id": "chem-120",
+      "category": "stoichiometry",
+      "result": "pass"
+    }
+  ],
+  "source": "oracle-derived synthetic demo"
+}

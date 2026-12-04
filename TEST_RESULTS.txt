@@ -1,0 +1,31 @@
+test_beer (test_benchmark.BenchmarkTests.test_beer) ... ok
+test_bool (test_benchmark.BenchmarkTests.test_bool) ... ok
+test_buffer (test_benchmark.BenchmarkTests.test_buffer) ... ok
+test_categories (test_benchmark.BenchmarkTests.test_categories) ... ok
+test_concentration (test_benchmark.BenchmarkTests.test_concentration) ... ok
+test_decay (test_benchmark.BenchmarkTests.test_decay) ... ok
+test_demo (test_benchmark.BenchmarkTests.test_demo) ... ok
+test_faraday (test_benchmark.BenchmarkTests.test_faraday) ... ok
+test_gibbs (test_benchmark.BenchmarkTests.test_gibbs) ... ok
+test_good (test_benchmark.BenchmarkTests.test_good) ... ok
+test_half_life (test_benchmark.BenchmarkTests.test_half_life) ... ok
+test_ideal_gas (test_benchmark.BenchmarkTests.test_ideal_gas) ... ok
+test_limiting (test_benchmark.BenchmarkTests.test_limiting) ... ok
+test_missing (test_benchmark.BenchmarkTests.test_missing) ... ok
+test_nernst (test_benchmark.BenchmarkTests.test_nernst) ... ok
+test_no_answer_leak (test_benchmark.BenchmarkTests.test_no_answer_leak) ... ok
+test_nonfinite (test_benchmark.BenchmarkTests.test_nonfinite) ... ok
+test_ph (test_benchmark.BenchmarkTests.test_ph) ... ok
+test_photon (test_benchmark.BenchmarkTests.test_photon) ... ok
+test_reproducibility (test_benchmark.BenchmarkTests.test_reproducibility) ... ok
+test_rounding (test_benchmark.BenchmarkTests.test_rounding) ... ok
+test_size (test_benchmark.BenchmarkTests.test_size) ... ok
+test_unique (test_benchmark.BenchmarkTests.test_unique) ... ok
+test_unknown (test_benchmark.BenchmarkTests.test_unknown) ... ok
+test_wrong_unit (test_benchmark.BenchmarkTests.test_wrong_unit) ... ok
+test_wrong_value (test_benchmark.BenchmarkTests.test_wrong_value) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.005s
+
+OK
