@@ -10,6 +10,8 @@ An AI-assisted educational portfolio starter for evaluating numerical chemistry 
 
 Explore category performance and failure modes, filter the benchmark by outcome, attempt questions, inspect reference formulas, and export your session answers as JSON for the Python evaluator. No paid APIs or external dependencies are required for the website.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_ChemLab-08776E?style=for-the-badge)](https://vivekiitb2708.github.io/chemistry-stem-reasoning-benchmark/web/)
+
 ### Run locally
 
 From the repository root:
