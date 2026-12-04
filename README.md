@@ -1,5 +1,7 @@
 # Advanced Chemistry & STEM Reasoning Benchmark
 
+[![Python Tests](https://github.com/vivekiitb2708/chemistry-stem-reasoning-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/vivekiitb2708/chemistry-stem-reasoning-benchmark/actions/workflows/tests.yml)
+
 An AI-assisted educational portfolio starter for evaluating numerical chemistry answers against reproducible reference calculations. 120 templated cases span thermodynamics, kinetics, equilibrium, spectroscopy, electrochemistry and stoichiometry. This is not a validated advanced exam or a live-model benchmark.
 
 ## Quick start
@@ -41,7 +43,7 @@ All inputs are hypothetical and use simplified models and stated constants. Each
 - `data/prompts.json`: answer-free questions.
 - `data/demo_report.json`: synthetic demonstration.
 - `tests/test_benchmark.py`: local automated tests.
-- `.github/workflows/tests.yml`: CI definition; remote execution not yet verified.
+- `.github/workflows/tests.yml`: CI definition; 26 tests passed on GitHub Actions.
 - `LEARNING_GUIDE.md`: walkthrough, interview preparation and independent exercises.
 
 ## Limits and next steps
@@ -49,3 +51,8 @@ The questions cover foundational numerical chemistry, not advanced organic mecha
 
 ## Contributions
 Initial code, synthetic dataset, documentation and tests were generated with AI assistance. Record dated personal changes and independent validation here as you complete the exercises. Do not claim independent authorship or professional client experience based on this starter.
+
+
+## Continuous integration
+
+All 26 tests passed on Ubuntu in GitHub Actions. The badge above tracks the current workflow; passing tests do not establish real-world model performance or independent authorship.
