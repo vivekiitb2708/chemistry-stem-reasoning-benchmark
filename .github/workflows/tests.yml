@@ -10,11 +10,24 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Run unit tests
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run Python unit tests
         run: python -m unittest discover -s tests -v
+      - name: Check browser scoring and benchmark parity
+        run: node web/test.js
+      - name: Regenerate synthetic report
+        run: python evaluator.py --demo --output report.json
+      - name: Verify Python report
+        run: python -c "import json; assert json.load(open('report.json')) == json.load(open('data/demo_report.json'))"
