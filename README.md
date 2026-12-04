@@ -4,6 +4,57 @@
 
 An AI-assisted educational portfolio starter for evaluating numerical chemistry answers against reproducible reference calculations. 120 templated cases span thermodynamics, kinetics, equilibrium, spectroscopy, electrochemistry and stoichiometry. This is not a validated advanced exam or a live-model benchmark.
 
+## ChemLab — interactive scientific evaluation dashboard
+
+**120 numerical questions · 6 chemistry domains · 12 question templates**
+
+Explore category performance and failure modes, filter the benchmark by outcome, attempt questions, inspect reference formulas, and export your session answers as JSON for the Python evaluator. No paid APIs or external dependencies are required for the website.
+
+### Run locally
+
+From the repository root:
+
+```sh
+python -m http.server 8001 --bind 127.0.0.1
+```
+
+Open [http://127.0.0.1:8001/web/](http://127.0.0.1:8001/web/).
+
+For public hosting, enable GitHub Pages from main / (root) in repository Settings → Pages. The expected [ChemLab demo URL](https://vivekiitb2708.github.io/chemistry-stem-reasoning-benchmark/web/) will be available after successful deployment.
+
+### Scientific evaluation dashboard
+
+| Domain | Synthetic demo passes |
+|---|---:|
+| Thermodynamics | 18/20 |
+| Kinetics | 18/20 |
+| Equilibrium | 20/20 |
+| Spectroscopy | 20/20 |
+| Electrochemistry | 20/20 |
+| Stoichiometry | 20/20 |
+| Total | 116/120 |
+
+The four injected failures are a wrong value, wrong unit, invalid number and missing response. These are synthetic scorer checks, not measured LLM performance.
+
+### Architecture
+
+```mermaid
+flowchart LR
+ A[Question dataset] --> B[Browser playground]
+ B --> C[Value and exact unit]
+ C --> D[Numerical tolerance check]
+ D --> E[Session feedback]
+ C --> F[JSON export]
+ F --> G[Python evaluator]
+ G --> H[Evaluation report]
+ H --> I[Benchmark dashboard]
+```
+
+The browser uses the same relative and absolute tolerance rule as Python for ordinary finite numbers and exact unit labels. Answers are stored only in memory for the current page session; export before navigating away. Missing answers count as failures in the full benchmark. The public dataset contains reference answers and is not a hidden test. Neither implementation assesses the reasoning process itself.
+
+Run `node web/test.js` with Node.js 22 to verify all 120 reference answers, validation behavior and synthetic report parity. The enhanced CI runs Python and JavaScript checks on Windows and Ubuntu. Browser interaction testing is separate.
+
+
 ## Quick start
 Python 3.10+; no third-party packages required. Run from the repository root:
 
