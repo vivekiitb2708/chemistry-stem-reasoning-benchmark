@@ -109,3 +109,7 @@ Initial code, synthetic dataset, documentation and tests were generated with AI 
 ## Continuous integration
 
 All 26 tests passed on Ubuntu in GitHub Actions. The badge above tracks the current workflow; passing tests do not establish real-world model performance or independent authorship.
+
+## Experimental extension
+
+[Add unit-aware numerical scoring and diagnostic reports](docs/quantity-scoring.md). This opt-in extension retains the original benchmark and reports. Personal validation tasks are pending; no new real-model or human results are claimed.
